@@ -1,0 +1,24 @@
+389114
+Alex Carter
+22.0
+Singing
+685015
+Jaden Harris
+31.0
+Acting
+121212
+Ethan Parnell
+19.0
+Nerd
+399012
+Mia Nolan
+27.0
+Dancing
+179318
+Elena Grayson
+45.0
+Comedy
+284139
+Sophia Lin
+29.0
+Instrumental Music
